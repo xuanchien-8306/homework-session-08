@@ -2,7 +2,8 @@
 
 Link chạy:
 Dịch vụ dùng: Chưa deploy
-Commit gắn tag v0.1:
+Commit gắn tag v0.1: Chưa gắn tag
+Commit triển khai đã kiểm: 539735f
 
 ## Từng task trong plan
 
